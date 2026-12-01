@@ -169,7 +169,7 @@
           <span class="font-bold text-3xl md:text-5xl tracking-tight mt-2">2026</span>
         </h2>
         <p class="mt-6 max-w-lg text-ink/65">
-          Four cities, one album. Shows start at 5 PM. Venues to be announced. Tickets on Khalti.
+          Five cities, one album. Shows start at 5 PM. Remaining venues to be announced. Tickets on Khalti.
         </p>
 
         {#if upcoming.length}

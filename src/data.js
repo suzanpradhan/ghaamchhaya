@@ -59,6 +59,7 @@ export const TOUR_SPONSOR = 'Xtreme Energy Drink';
 
 // date: YYYY-MM-DD (Nepal time). time: 24h local start. venue: null = TBA. price: [min, max] NPR.
 export const SHOWS = [
+  { date: '2026-11-21', time: '17:00', city: 'Chitwan', venue: 'Campa Chaur, Narayangarh', price: [500, 1000], tickets: 'https://events.khalti.com/events/ET2642FJU2YU' },
   { date: '2026-12-05', time: '17:00', city: 'Butwal', venue: 'BICC', price: [500, 1500], tickets: 'https://events.khalti.com/events/ET263ZFA3BLZ' },
   { date: '2026-12-12', time: '17:00', city: 'Itahari', venue: null, price: [500, 1500], tickets: 'https://events.khalti.com/events/ET26CNQNPJ5C' },
   { date: '2026-12-18', time: '17:00', city: 'Pokhara', venue: null, price: [500, 1500], tickets: 'https://events.khalti.com/events/ET26HPA87397' },

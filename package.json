@@ -1,0 +1,20 @@
+{
+  "name": "ghaamchhaya",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build --ssr src/entry-server.js --outDir node_modules/.cache/ssr && node scripts/prerender.js",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@fontsource/instrument-serif": "^5.3.0",
+    "@fontsource/noto-serif-devanagari": "^5.3.0",
+    "@sveltejs/vite-plugin-svelte": "^7.3.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "svelte": "^5.59.2",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.0"
+  }
+}

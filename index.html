@@ -1,85 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
-<head> 
+<head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-Content-Type-Options" content="nosniff">
-    <meta name="referrer" content="strict-origin-when-cross-origin">
-    <title>Ghaam Chhaya | Yabesh Thapa</title>
-    <meta name="description" content="Yabesh Thapa - Ghaam Chhaya">
-    <meta name="keywords" content="ghaamchhaya, yabesh, yabesh thapa, ghaam chhaya, ghaam chhaya yabesh thapa">
+    <title>GhaamChhaya – Yabesh Thapa | Nepal Tour 2026 Tickets &amp; Album</title>
+    <meta name="description" content="GhaamChhaya (घामछाया), the debut album by Yabesh Thapa. Nepal Tour 2026: Butwal 5 Dec, Itahari 12 Dec, Pokhara 18 Dec, Kathmandu 24 Dec. Tickets on Khalti.">
     <meta name="author" content="Yabesh Thapa">
-    
+    <meta name="theme-color" content="#0b0b0b">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
     <link rel="canonical" href="https://ghaamchhaya.com/">
     <link rel="icon" type="image/x-icon" href="/favicon.ico">
-    
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <!-- Hero is the first paint: fetch its poster and fonts early. -->
+    <link rel="preload" as="image" href="/images/hero-poster.webp" type="image/webp" fetchpriority="high">
+    <link rel="preload" as="image" href="/images/tour/ghaamchhaya-tour-lockup.png" fetchpriority="high">
+    <link rel="preload" as="font" href="/fonts/HelveticaNowDisplay-Bold.woff2" type="font/woff2" crossorigin>
+    <link rel="preconnect" href="https://classxpresentation.s3.ap-southeast-1.amazonaws.com">
+
     <!-- Open Graph / Facebook / WhatsApp -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ghaamchhaya.com/">
-    <meta property="og:title" content="Ghaam Chhaya | Yabesh Thapa">
-    <meta property="og:description" content="Yabesh Thapa - Ghaam Chhaya">
-    <meta property="og:image" content="https://ghaamchhaya.com/og_ghaam_chhaya.jpg">
+    <meta property="og:site_name" content="GhaamChhaya">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="GhaamChhaya Nepal Tour 2026 – Yabesh Thapa">
+    <meta property="og:description" content="Yabesh Thapa live in Butwal, Itahari, Pokhara and Kathmandu this December. Tickets, tour dates and the debut album GhaamChhaya.">
+    <meta property="og:image" content="https://ghaamchhaya.com/og_ghaamchhaya_tour.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
-    <meta property="og:site_name" content="Ghaam Chhaya">
-    
-    <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:url" content="https://ghaamchhaya.com/">
-    <meta name="twitter:title" content="Ghaam Chhaya | Yabesh Thapa">
-    <meta name="twitter:description" content="Yabesh Thapa - Ghaam Chhaya">
-    <meta name="twitter:image" content="https://ghaamchhaya.com/og_ghaam_chhaya.jpg">
+    <meta property="og:image:alt" content="Yabesh Thapa – GhaamChhaya Nepal Tour 2026 poster">
 
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="/styles.css">
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="GhaamChhaya Nepal Tour 2026 – Yabesh Thapa">
+    <meta name="twitter:description" content="Yabesh Thapa live in Butwal, Itahari, Pokhara and Kathmandu this December. Tickets, tour dates and the debut album GhaamChhaya.">
+    <meta name="twitter:image" content="https://ghaamchhaya.com/og_ghaamchhaya_tour.jpg">
+    <meta name="twitter:image:alt" content="Yabesh Thapa – GhaamChhaya Nepal Tour 2026 poster">
 </head>
 
-<body class="bg-black overflow-hidden">
-    <div class="video-bg">
-        <video
-            id="bgVideo"
-            class="h-full w-full object-cover"
-            autoplay loop muted playsinline
-            disablePictureInPicture
-            preload="auto"
-            poster="/cover.png"
-        >
-            <source src="https://classxpresentation.s3.ap-southeast-1.amazonaws.com/ghaam_chhaya_intro.mp4" type="video/mp4">
-        </video>
-    </div>
-    
-    <script>
-        const TARGET_DATE = new Date('2025-12-19T13:15:00Z').getTime();
-        const IS_FINISHED = Date.now() >= TARGET_DATE;
-    </script>
-    
-    <div class="fixed inset-0 flex items-center justify-center z-10">
-        <div class="flex flex-col items-center">
-            <div id="finishedTitle" class="countdown-container mb-6">
-                <script>document.currentScript.parentElement.classList.toggle('hidden', !IS_FINISHED);</script>
-                <h1 class="text-white text-4xl md:text-5xl font-bold tracking-wide">Ghaam Chhaya</h1>
-                <p class="text-white text-lg md:text-xl font-light tracking-wide text-center">Yabesh Thapa</p>
-            </div>
-            
-            <!-- Countdown Timer -->
-            <div id="countdownTimer" class="countdown-container mb-4">
-                <script>document.currentScript.parentElement.classList.toggle('hidden', IS_FINISHED);</script>
-                <div id="countdown" class="countdown-text text-white text-4xl md:text-6xl tracking-tight">00:00:00:00</div>
-            </div>
-            
-            <a 
-                id="orderBtn"
-                href="https://classxpresentation.com/global/shop/product/ghaam-chhaya" 
-                class="splash-btn px-4 py-2 bg-white/90 text-black rounded-lg text-sm md:text-base hover:bg-white shadow-2xl"
-            ><script>document.write(IS_FINISHED ? 'Buy Now' : 'Pre Order Ghaam Chhaya');</script></a>
-        </div>
-    </div>
-    
-    <div class="fixed bottom-16 left-1/2 -translate-x-1/2 z-10 opacity-0 animate-[fadeIn_1s_ease-in_0.7s_forwards]">
-        <img src="/gc_code.svg" alt="GC Code" class="w-24 md:w-28 h-auto opacity-80">
-    </div>
-    
-    <script src="/main.js"></script>
+<body class="bg-black">
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
 </body>
 </html>
